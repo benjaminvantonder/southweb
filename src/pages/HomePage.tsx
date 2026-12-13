@@ -107,11 +107,11 @@ export function HomePage() {
               >
                 <div className="overflow-hidden border-b-2 border-ink">
                   <img
-                    src={project.previewImage}
-                    srcSet={buildSrcSet(project.previewImage, 1200)}
+                    src={project.image}
+                    srcSet={buildSrcSet(project.image, 1280)}
                     sizes="(min-width: 1024px) 33vw, 100vw"
-                    alt={project.previewImageAlt}
-                    width={1200}
+                    alt={project.imageAlt}
+                    width={1280}
                     height={800}
                     loading="lazy"
                     decoding="async"
@@ -146,7 +146,7 @@ export function HomePage() {
           <ol className="grid gap-6 sm:grid-cols-2">
             {PROCESS.slice(0, 3).map((step) => (
               <li key={step.number} className="border-2 border-ink bg-[#faf7ef] p-6 shadow-hard">
-                <span className="font-display text-5xl text-orange-deep">{step.number}</span>
+                <span className="font-display text-5xl text-orange">{step.number}</span>
                 <h3 className="display mt-3 text-2xl text-ink">{step.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-ink/70">{step.body}</p>
               </li>

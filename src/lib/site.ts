@@ -107,8 +107,6 @@ export type WorkProject = {
   summary: string
   image: string
   imageAlt: string
-  previewImage: string
-  previewImageAlt: string
   url: string
   result: string
 }
@@ -123,8 +121,6 @@ export const WORK: WorkProject[] = [
       'Showcase site for a residential architecture practice, covering design work and developer services.',
     image: '/images/work-fvt.jpg',
     imageAlt: 'FVT Architecture website showing residential architecture work',
-    previewImage: '/images/preview-architecture.jpg',
-    previewImageAlt: 'Modern South African house exterior',
     url: 'https://fvt.co.za',
     result: 'Live at fvt.co.za',
   },
@@ -136,8 +132,6 @@ export const WORK: WorkProject[] = [
       'Community emergency response site covering medical response, safety, training, volunteers and donations.',
     image: '/images/work-certsa.jpg',
     imageAlt: 'CERT-SA website showing emergency response and community services',
-    previewImage: '/images/preview-emergency.jpg',
-    previewImageAlt: 'Paramedic providing emergency medical response',
     url: 'https://certsa.org',
     result: 'Live at certsa.org',
   },
@@ -149,8 +143,6 @@ export const WORK: WorkProject[] = [
       'Production services site for sound, lighting, photography and video, in business since 2014.',
     image: '/images/work-steller.jpg',
     imageAlt: 'Steller Industries website showing sound, light and vision services',
-    previewImage: '/images/preview-production.jpg',
-    previewImageAlt: 'Concert stage lighting for a live production',
     url: 'https://stellerindustries.co.za',
     result: 'Live at stellerindustries.co.za',
   },

@@ -102,7 +102,7 @@ export function ContactPage() {
               <div className="mt-8 border-2 border-ink bg-cream p-6">
                 <p className="font-display text-2xl break-words text-ink">Thanks, {name || 'friend'}.</p>
                 <p className="mt-3 text-sm text-ink/70">
-                  Your email app should have opened with the message. If it didn’t, email us directly at{' '}
+                  Your email app should have opened with the message. If it didn’t, email us direcnpmtly at{' '}
                   <a href={`mailto:${SITE.email}`} className="font-semibold break-all text-ink underline">
                     {SITE.email}
                   </a>
